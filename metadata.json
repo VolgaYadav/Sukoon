@@ -1,0 +1,6 @@
+{
+  "name": "SUKOON",
+  "description": "AI-Based Predictive Personnel Stress & Welfare Monitoring System for Uniformed Forces (Army, Navy, Air Force, Police)",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
